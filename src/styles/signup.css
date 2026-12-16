@@ -1,0 +1,200 @@
+.signup-form h1,
+.password-form h1,
+.created-content h1 {
+  margin: 0;
+}
+
+.signup-form__intro,
+.password-form > p,
+.created-content p {
+  margin: 12px 0 20px;
+  color: #4f4f4f;
+  font-size: 12.5px;
+  line-height: 1.28;
+}
+
+.signup-method {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(328px, 100%);
+  height: 38px;
+  margin: 0 0 10px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 1px 16px rgb(0 0 0 / 5%);
+}
+
+.signup-method button {
+  border: 0;
+  border-radius: 22px;
+  background: transparent;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.signup-method button.is-active {
+  background: #17151d;
+  color: #fff;
+}
+
+.signup-field,
+.password-field {
+  display: block;
+  position: relative;
+  width: min(328px, 100%);
+  height: 54px;
+  margin-top: 12px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 1px 13px rgb(0 0 0 / 5%);
+  text-align: left;
+}
+
+.signup-field.is-focused {
+  border-color: #ff5e24;
+}
+
+.signup-field > span,
+.password-field > span {
+  display: block;
+  padding: 9px 13px 0;
+  color: #242424;
+  font-size: 9.5px;
+  line-height: 1;
+}
+
+.signup-field input,
+.password-field input,
+.phone-input input {
+  width: 100%;
+  height: 32px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  padding: 2px 13px 8px;
+  color: #777;
+  font-size: 13.5px;
+}
+
+.signup-field.has-error,
+.password-field.has-error {
+  border-color: #c83d32;
+}
+
+.field-error {
+  margin: 6px 2px 0;
+  color: #b92f25;
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: left;
+}
+
+.signup-field input::placeholder,
+.password-field input::placeholder {
+  color: #8d8d8d;
+  opacity: 1;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  padding-left: 9px;
+}
+
+.country-code {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  color: #777;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.country-code svg {
+  width: 10px;
+  height: 10px;
+}
+
+.password-form {
+  transform: translateY(-5px);
+}
+
+.password-visibility {
+  min-height: 44px;
+  margin: -4px auto 0;
+  border: 0;
+  background: transparent;
+  color: #6a4a40;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.password-form h1 {
+  margin-bottom: 12px;
+  white-space: nowrap;
+}
+
+.password-form > p {
+  margin: 0 0 20px;
+}
+
+.password-field {
+  height: 46px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  border: 1px solid #f1f1f1;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.password-field > span {
+  padding-top: 7px;
+}
+
+.password-field input {
+  height: 25px;
+  padding-top: 0;
+  padding-bottom: 4px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.password-form .signup-submit {
+  margin-top: 21px;
+}
+
+.created-content {
+  width: min(360px, 100%);
+  transform: translateY(-5px);
+}
+
+.created-mark {
+  display: block;
+  width: min(168px, 45vw);
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0 auto 20px;
+  object-fit: contain;
+}
+
+.created-content h1 {
+  font-size: 22px;
+}
+
+.created-content p {
+  margin: 10px 0 16px;
+  font-size: 12.5px;
+  line-height: 1.25;
+}
+
+.created-content .signup-submit {
+  margin-top: 0;
+}

@@ -1,0 +1,35 @@
+import { subscriptionPlans } from '../constants/subscriptionPlans'
+
+export const legalSections = {
+  Terms: [
+    ['Disclaimer & Terms of Use for Fixit', 'Fixit is a platform owned and operated by FixitGroup LLC ("Company", "we", "our" or "us") that connects users seeking home repair services ("Users") with independent contractors ("Contractors").'],
+    ['1. Platform Only', 'Fixit is a technology platform providing a venue for Users and Contractors to connect. Fixit does not provide repair services, act as a contractor, or guarantee the performance or quality of any contractor.'],
+    ['2. No Guarantees or Warranties', 'Fixit does not warrant or guarantee the quality, suitability, legality, reliability, accuracy or timeliness of services provided by Contractors.'],
+    ['3. Independent Transactions', 'Any agreements, terms or transactions entered into between Users and Contractors are solely between those parties. Fixit is not a party to any such agreements.'],
+    ['4. Payment Terms', `Fixit changes Contractors a flat fee of ${subscriptionPlans.monthly.price} to access the platform.`],
+    ['5. No Employee Relationship', 'Contractors are not employees or agents of Fixit.'],
+    ['6. Prohibited Activities', 'Users and Contractors are prohibited from engaging in fraudulent, illegal or misleading activities.'],
+    ['7. Disputes Between Users and Contractors', 'Fixit will not mediate disputes between Users and Contractors.'],
+    ['8. Indemnification', 'Users and Contractors agree to indemnify and hold harmless Fixit and its officers, directors, employees and affiliates from claims arising from their conduct.'],
+    ['9. Privacy and Data Use', 'Fixit collects and uses personal information in accordance with its Privacy Policy.'],
+    ['10. Limitation of Liability', 'To the extent permitted by law, Fixit totals liability for damages will not exceed the amount paid by the User or Contractor to Fixit in the twelve months preceding the claim.'],
+    ['11. Termination of Use', 'Fixit reserves the right to suspend or terminate any account for violations of these Terms.'],
+    ['12. Modifications to Terms', 'Fixit reserves the right to modify these Terms at any time.'],
+    ['13. Governing Law', 'These Terms are governed by the laws of the jurisdiction in which Fixit operates.'],
+  ],
+  Privacy: [
+    ['Fixit Privacy Policy', 'This Privacy Policy describes how Fixit collects, uses and protects personal information when you use our website and services.'],
+    ['1. Information We Collect', 'We collect personal information that you provide directly, including your name, email address, phone number and account details.'],
+    ['2. Automatically Collected Information', 'When you access our Site and Services, we automatically collect certain information about your device and usage.'],
+    ['3. Cookies and Tracking Technologies', 'We use cookies and similar technologies to collect information about your usage and interactions with our Site.'],
+    ['4. Third-Party Information', 'We may receive information about you from third-party sources, such as social media platforms and partners.'],
+    ['5. How We Use Your Information', 'We use the information to provide, operate and improve our services, communicate with you and protect our platform.'],
+    ['6. Sharing Your Information', 'We may share information with service providers, contractors and where required by law.'],
+    ['7. Security of Your Information', 'We implement technical and organizational measures to protect your personal information.'],
+    ['8. Children’s Privacy', 'Our services are not directed to children under 13.'],
+    ['9. Third-Party Websites', 'Our Site may contain links to third-party websites.'],
+    ['10. International Transfers', 'Information may be transferred to and processed in other countries.'],
+    ['11. Data Retention', 'We retain personal information for as long as necessary to provide our services.'],
+    ['12. Contact Us', 'Questions about this Privacy Policy can be sent to info@fixitgroup.com.'],
+  ],
+}

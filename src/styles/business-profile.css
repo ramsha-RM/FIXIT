@@ -1,0 +1,262 @@
+.business-profile-page {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  color: #0e0c0b;
+}
+
+.business-profile-header {
+  position: absolute;
+  z-index: 1;
+  top: min(40px, 2.778vw, 4.444vh);
+  right: min(50px, 3.472vw, 5.556vh);
+  left: min(50px, 3.472vw, 5.556vh);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.business-profile-header .business-profile-back {
+  order: -1;
+}
+
+.business-profile-logo {
+  display: grid;
+  width: min(121px, 8.403vw, 13.444vh);
+  height: min(50px, 3.472vw, 5.556vh);
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ee7034;
+  box-shadow: 0 20px 24px rgb(238 112 52 / 15%);
+}
+
+.business-profile-logo img {
+  display: block;
+  width: min(95px, 6.597vw, 10.556vh);
+  height: min(34px, 2.361vw, 3.778vh);
+  object-fit: cover;
+}
+
+.business-profile-help summary {
+  min-height: min(44px, 3.056vw, 4.889vh);
+  padding-inline: min(15px, 1.042vw, 1.667vh);
+  font-size: min(15px, 1.042vw, 1.667vh);
+}
+
+.business-profile-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  width: min(385px, 26.736vw, 42.778vh, calc(100% - 48px));
+  flex-direction: column;
+  align-items: center;
+  gap: min(40px, 2.778vw, 4.444vh);
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.business-profile-art {
+  position: relative;
+  width: min(359px, 24.931vw, 39.889vh);
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 359 / 349;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.business-profile-art img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.business-profile-art__frame {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.business-profile-art__stars {
+  inset: 6.92% 9.03% 17.49% 9.82%;
+  width: 80.99%;
+  height: 75.59%;
+}
+
+.business-profile-art__medal {
+  inset: 14.9% 21.21% 2.79% 16.57%;
+  width: 62.22%;
+  height: 82.31%;
+}
+
+.business-profile-art__character {
+  inset: 9.2% 24.81% 33.39% 21.36%;
+  width: 53.83%;
+  height: 57.41%;
+}
+
+.business-profile-copy {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: min(15px, 1.042vw, 1.667vh);
+}
+
+.business-profile-copy h1 {
+  width: min(318px, 22.083vw, 35.333vh, 100%);
+  margin: 0;
+  color: #0e0c0b;
+  font-size: min(26px, 1.806vw, 2.889vh);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.business-profile-copy p {
+  width: min(335px, 23.264vw, 37.222vh, 100%);
+  margin: 0;
+  color: #0e0e0c;
+  font-size: min(14px, 0.972vw, 1.556vh);
+  font-weight: 500;
+  line-height: 1.3;
+  opacity: 0.7;
+}
+
+.business-profile-next {
+  width: 100%;
+  min-height: min(64px, 4.444vw, 7.111vh);
+  border: 0;
+  border-radius: 20px;
+  background: #0e0c0b;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: min(16px, 1.111vw, 1.778vh);
+  font-weight: 600;
+}
+
+.business-profile-next:focus-visible {
+  outline: 3px solid rgb(238 112 52 / 45%);
+  outline-offset: 3px;
+}
+
+.business-profile-footer {
+  position: absolute;
+  right: min(50px, 3.472vw, 5.556vh);
+  bottom: min(40px, 2.778vw, 4.444vh);
+  left: min(40px, 2.778vw, 4.444vh);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: #0e0c0b;
+  font-size: min(14px, 0.972vw, 1.556vh);
+  line-height: 1.3;
+}
+
+.business-profile-footer nav {
+  display: flex;
+  gap: min(32px, 2.222vw, 3.556vh);
+}
+
+.business-profile-footer a {
+  color: inherit;
+  text-underline-offset: 2px;
+}
+
+.business-profile-header a:focus-visible,
+.business-profile-footer a:focus-visible {
+  outline: 3px solid rgb(238 112 52 / 45%);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .business-profile-page {
+    display: flex;
+    min-height: 100svh;
+    flex-direction: column;
+    padding: 22px 24px 26px;
+    overflow: visible;
+    border-radius: 0;
+  }
+
+  .business-profile-header,
+  .business-profile-footer,
+  .business-profile-content {
+    position: static;
+    width: 100%;
+  }
+
+  .business-profile-content {
+    margin: auto;
+    gap: 24px;
+    transform: none;
+  }
+
+  .business-profile-logo {
+    width: 121px;
+    height: 50px;
+  }
+
+  .business-profile-logo img {
+    width: 95px;
+    height: 34px;
+  }
+
+  .business-profile-help summary {
+    min-height: 42px;
+    padding-inline: 14px;
+    font-size: 13px;
+  }
+
+  .business-profile-art {
+    width: min(280px, 76vw);
+    height: auto;
+    aspect-ratio: 359 / 349;
+  }
+
+  .business-profile-copy {
+    gap: 12px;
+  }
+
+  .business-profile-copy h1 {
+    width: min(318px, 100%);
+    font-size: 24px;
+  }
+
+  .business-profile-copy p {
+    width: min(335px, 100%);
+    font-size: 13px;
+  }
+
+  .business-profile-next {
+    min-height: 58px;
+    font-size: 16px;
+  }
+
+  .business-profile-footer {
+    flex-direction: column;
+    margin-top: 30px;
+    font-size: 12px;
+  }
+
+  .business-profile-footer nav {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .business-profile-page {
+    padding-inline: 16px;
+  }
+
+  .business-profile-footer nav {
+    gap: 14px;
+  }
+}
+

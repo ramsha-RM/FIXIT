@@ -1,0 +1,80 @@
+.started-content h1 {
+  margin: 0 0 34px;
+}
+
+.started-content .signup-submit {
+  margin-top: 0;
+}
+
+.social-divider {
+  display: flex;
+  width: min(328px, 100%);
+  align-items: center;
+  gap: 10px;
+  margin: 24px auto 26px;
+  color: #555;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.social-divider::before,
+.social-divider::after {
+  height: 1px;
+  flex: 1;
+  background: #ededed;
+  content: "";
+}
+
+.social-options {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.social-option {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #f8f5f2;
+  cursor: pointer;
+}
+
+.social-option svg {
+  width: 22px;
+  height: 22px;
+  fill: #171717;
+}
+
+.login-prompt {
+  margin: 30px 0 0;
+  color: #555;
+  font-size: 12px;
+}
+
+.login-prompt a {
+  color: #ff6841;
+  text-decoration: underline;
+}
+
+.login-prompt button {
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: #ff6841;
+  cursor: pointer;
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.social-option:focus-visible,
+.signup-method button:focus-visible,
+.password-visibility:focus-visible,
+.permission-skip:focus-visible,
+.login-prompt button:focus-visible {
+  outline: 3px solid rgb(245 107 47 / 35%);
+  outline-offset: 3px;
+}

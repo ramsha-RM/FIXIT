@@ -1,0 +1,78 @@
+:root {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  color: #151515;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+#root {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+}
+
+.app-status-page,
+.app-error {
+  display: grid;
+  width: min(520px, calc(100% - 32px));
+  min-height: 100svh;
+  place-content: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.app-status-page h1,
+.app-error h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.app-status-page p,
+.app-error p {
+  margin: 0;
+  color: #595959;
+  line-height: 1.5;
+}
+
+.app-status-page button,
+.app-error button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 14px;
+  background: #17151d;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  padding: 0 24px;
+}
